@@ -4,7 +4,7 @@ client: InstantCVFit
 year: "2026"
 category: Product
 excerpt: Full-stack AI resume tailoring platform built to automate ATS alignment and version control.
-description: A case study on building InstantCVFit, an AI resume tailoring tool engineered with React, TypeScript, Cloudflare Workers, and Supabase.
+description: A case study on building InstantCVFit, an AI resume tailoring SaaS engineered with React, TypeScript, Cloudflare Workers, and Supabase (PostgreSQL).
 image:
   src: /assets/projects/instantcvfit.png
   alt: InstantCVFit web application interface displaying resume customization tools and job description input
@@ -12,17 +12,17 @@ image:
   height: 675
 services:
   [
-    "Full-stack development",
-    "AI API integration",
-    "Database architecture",
-    "UI/UX engineering",
+    "Full-stack architecture",
+    "AI & edge integration",
+    "PostgreSQL database design",
+    "Product engineering",
   ]
 technologies:
   [
     "React",
     "TypeScript",
     "Cloudflare Workers",
-    "Supabase",
+    "Supabase (PostgreSQL)",
     "Google Gemini API",
     "Fluent UI",
   ]
@@ -41,31 +41,31 @@ draft: false
 
 ## The problem with manual application tailoring
 
-Applying for software roles after a layoff exposed a clear operational bottleneck. Every job description required a targeted resume aligned with specific keywords, skills, and Applicant Tracking Systems (ATS).
+High-volume technical job searches expose an immediate operational bottleneck. Every role requires a targeted resume aligned with specific keywords, domain terminology, and Applicant Tracking Systems (ATS).
 
-Manually adjusting bullet points for dozens of applications produced a chaotic pile of local PDF versions on disk. Existing AI writing tools frequently hallucinated job titles, invented non-existent technical skills, and produced generic prose. The process needed automated keyword alignment grounded strictly in real candidate experience, without local file clutter.
+Manually adjusting bullet points across dozens of applications quickly produces a chaotic pile of local PDF versions on disk. Meanwhile, generic AI writing tools frequently hallucinate job titles, invent non-existent technical skills, and output bloated prose. The workflow needed automated keyword alignment grounded strictly in real candidate experience, without local file clutter.
 
 ## What I built
 
-As a full-stack web developer and frontend engineer, I took complete ownership of InstantCVFit from initial architecture to final production deployment on Firebase.
+Taking end-to-end ownership as a Senior Software Engineer, I architected and shipped InstantCVFit from initial database design to production deployment on Cloudflare Workers and Firebase Hosting.
 
-I designed the platform to process raw resumes against target job descriptions, rewrite bullet points with strong action verbs, and enforce strict ATS styling rules.
+I designed the system to parse raw resumes against target job descriptions, rewrite bullet points with strong action verbs, and enforce strict ATS formatting rules.
 
-- **Client-side document parsing.** Integrated `pdf.js` directly within the React frontend to parse uploaded resume files and handle multi-column layouts locally before payload transmission.
-- **Grounded AI prompt pipeline.** Configured the Google Gemini API through Cloudflare Workers edge functions. Prompts strictly enforce grounding rules, ensuring the model never invents employment history, credentials, or fake dates.
-- **Data persistence and auth with Supabase.** Structured PostgreSQL tables to store persistent baseline resumes and saved generation history. Configured Google OAuth alongside tier-based rate limiting to grant 3 guest generations and 50 daily generations for authenticated accounts.
-- **ATS-optimized browser rendering.** Built client-side PDF export features using Fluent UI and custom print stylesheets. Users can visually review job-matched keywords in the workspace before generating clean print files directly through native browser print routines.
+- **Client-side document parsing.** Integrated `pdf.js` directly within the React client to parse uploaded resume files and detect multi-column layouts locally before payload transmission—keeping raw user documents off third-party storage.
+- **Grounded AI prompt pipeline.** Configured the Google Gemini API behind Cloudflare Workers edge functions with CORS protection and strict grounding instructions, ensuring the model never fabricates employment history, credentials, or dates.
+- **Data persistence and auth with Supabase.** Structured PostgreSQL schemas with Row-Level Security (RLS) to store baseline resumes and versioned generation history. Configured Google OAuth alongside tiered rate-limiting middleware supporting 3 guest generations and 50 daily generations for authenticated users.
+- **ATS-optimized browser rendering.** Built client-side PDF export workflows using Fluent UI and custom print stylesheets. Users inspect job-matched keywords directly in the workspace before generating clean, ATS-parseable PDFs via native browser print routines.
 
 ## What shipped and impact
 
-The platform transformed an inefficient 30-minute editing session into a streamlined workflow completed in under two minutes per application.
+The platform compressed an inefficient 30-minute manual editing session into a streamlined workflow completed in under two minutes per application.
 
-Centralizing all generated resumes in a structured cloud database eliminated local file management entirely. Candidates maintain one baseline resume in the app, tailoring targeted variations on demand with full access to previous outputs.
+Centralizing tailored resumes in a structured PostgreSQL database eliminated local file management entirely. Candidates maintain a single baseline resume in the app, generating targeted variations on demand with full version history.
 
-> Tailoring a resume for every job application used to consume hours and leave dozens of orphaned files on my drive. Automating the grounding and rendering logic reduced prep time to two minutes while maintaining complete accuracy.
+> Tailoring a resume for every job application used to consume hours and leave dozens of orphaned files on disk. Automating the grounding and rendering pipeline reduced prep time to under two minutes while maintaining complete factual accuracy.
 
 ## What I would do differently
 
-In the initial release, PDF text extraction runs on the main browser thread. For large or complex multi-page inputs, delegating layout parsing to a Web Worker thread will prevent UI frame drops on lower-end mobile devices.
+In the initial release, PDF text extraction runs on the main browser thread. For dense multi-page inputs, delegating layout parsing to a dedicated Web Worker thread will prevent UI frame drops on lower-end mobile devices.
 
-Architectural iterations are also underway to introduce an in-app rich editor. Allowing candidates to make minor manual tweaks directly in the workspace avoids redundant LLM API calls, reducing latency and operational costs. Additionally, replacing immediate PDF file downloads with an interactive canvas export flow will streamline document staging for active job hunts.
+Architectural iterations are also underway to introduce an in-app rich editor. Allowing candidates to make minor manual tweaks directly in the workspace avoids redundant LLM API calls, reducing latency and token costs while streamlining document staging for active job hunts.

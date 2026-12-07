@@ -15,11 +15,11 @@ const projects = (await getCollection("projects"))
 const categories = [...new Set(projects.map((p) => p.data.category))].sort();
 
 const pageTitle = "Work";
-const headingText = `${projects.length} projects, ${projects.length} different arguments.`; // "Production frontend architecture and custom software.";
+const headingText = `${projects.length} projects, ${projects.length} different arguments.`;
 const eyebrowText = "Selected Work";
 const introText =
-  "A detailed look at web applications, platform migrations, and enterprise tooling engineered for high performance, maintainability, and user precision.";
-const metaDescription = `Case studies in frontend architecture, legacy migrations, design systems, and AI web applications by Senior Frontend Engineer ${siteConfig.author}.`;
+  "A detailed look at full-stack applications, AI products, legacy migrations, and enterprise systems engineered for high performance, maintainability, and precision.";
+const metaDescription = `Case studies in full-stack architecture, AI web applications, legacy migrations, and edge systems by Senior Software Engineer ${siteConfig.author}.`;
 
 const jsonLd = graph([
   personSchema(siteConfig),

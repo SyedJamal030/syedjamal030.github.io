@@ -3,51 +3,51 @@ import type { ToolkitItem } from "~/types";
 export const toolkit: ToolkitItem[] = [
   {
     icon: "code",
-    title: "Frontend Architecture",
+    title: "Full-Stack Architecture",
     detail:
-      "Scalable component structures built in React, Next.js, and TypeScript for long-term maintainability.",
+      "End-to-end applications built in TypeScript, React, Next.js, and Node.js for long-term maintainability.",
   },
   {
     icon: "layers",
-    title: "Full-Stack Capability",
+    title: "Databases & Auth",
     detail:
-      "Database schemas, authentication, and API integrations using Supabase, Firebase, and Cloudflare Workers.",
+      "Relational schemas, row-level security, and RBAC using PostgreSQL (Supabase) and Firebase.",
   },
   {
     icon: "spark",
-    title: "UI Systems & Tokens",
+    title: "AI & Edge Integration",
     detail:
-      "Component systems engineered with Tailwind CSS and shadcn/ui that match Figma specs precisely.",
+      "Grounded LLM pipelines, streaming interfaces, and rate-limited APIs on Cloudflare Workers.",
   },
   {
     icon: "type",
     title: "State & Data Flow",
     detail:
-      "Predictable state management using TanStack Query, Redux Toolkit, and Zustand for complex data paths.",
+      "Predictable client and server state using TanStack Query, Redux Toolkit, and Zustand for complex data paths.",
   },
   {
     icon: "device",
-    title: "Responsive Execution",
+    title: "UI Systems & Tokens",
     detail:
-      "Mobile-first layouts tested systematically across viewports from 320px mobile up to ultrawide displays.",
+      "Lightweight, accessible component systems engineered with Tailwind CSS and shadcn/ui.",
   },
   {
     icon: "motion",
     title: "Performance Tuning",
     detail:
-      "Core Web Vitals optimization, code-splitting, and lazy loading for instant initial page rendering.",
+      "Core Web Vitals optimization, code-splitting, and edge caching for sub-100ms response times.",
   },
   {
     icon: "flag",
-    title: "Accessibility & Standards",
+    title: "Zero-Downtime Migrations",
     detail:
-      "Semantic HTML, WCAG contrast compliance, and complete keyboard navigation support built in.",
+      "Incremental rewrites from legacy monoliths (Oracle APEX, Framer, V1 apps) to modern stacks.",
   },
   {
     icon: "pen",
-    title: "Framework Adaptability",
+    title: "Cross-Functional Execution",
     detail:
-      "Rapid adoption of new stacks, legacy codebases, and backend tooling without losing shipping velocity.",
+      "Seamless collaboration across Python/FastAPI, Django, DevOps, and product design teams.",
   },
 ];
 
@@ -55,5 +55,5 @@ export const toolkitHeading = {
   eyebrow: "How I Work",
   title: "Pragmatic engineering focused on shipping reliable products.",
   intro:
-    "Modern web development requires more than assembling static UI elements. I bring clean architecture, end-to-end feature ownership, and code bases your engineering team can maintain easily.",
+    "Modern software engineering requires more than assembling UI components. I bring clean system architecture, end-to-end feature ownership, and codebases your engineering team can scale easily.",
 };
