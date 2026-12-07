@@ -54,8 +54,11 @@ const connected = endpoint.length > 0;
   <div class="field">
     <label for="cf-type">What is this about?</label>
     <select id="cf-type" name="project_type">
-      <option value="web-development" selected
-        >Frontend & Web Engineering</option
+      <option value="full-time-role" selected
+        >Full-Time Senior Role (Remote)</option
+      >
+      <option value="full-stack-ai-engineering"
+        >Full-Stack & AI Product Engineering</option
       >
       <option value="custom-business-systems"
         >Custom Business System / ERP</option
@@ -66,7 +69,7 @@ const connected = endpoint.length > 0;
       <option value="product-orchestration"
         >Cross-Functional Team Delivery</option
       >
-      <option value="code-audit">Codebase Review or Audit</option>
+      <option value="code-audit">Architecture & Performance Audit</option>
       <option value="something-else">Something else</option>
     </select>
   </div>
@@ -74,8 +77,8 @@ const connected = endpoint.length > 0;
   <div class="field">
     <label for="cf-message">The brief</label>
     <p class="hint" id="cf-message-hint">
-      What is broken, who it is breaking for, and what happens if it stays that
-      way.
+      Share the role details, or tell me what is broken, who it is breaking for,
+      and what outcome you need.
     </p>
     <textarea
       id="cf-message"

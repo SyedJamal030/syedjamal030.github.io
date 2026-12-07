@@ -9,18 +9,18 @@ export const hero = {
   /** Rendered on two lines. */
   nameLines: ["Syed", "Jamal"],
   intro:
-    "Senior frontend engineer building web applications that handle complex data, load instantly, and convert users.",
+    "Senior software engineer building full-stack web applications and AI products that handle complex data, load instantly, and scale cleanly.",
   ctaLabel: "See the work",
   ctaHref: "/work/",
   photo: {
     src: "/assets/avatar.png",
-    alt: "Syed Jamal, senior frontend engineer",
+    alt: "Syed Jamal, senior software engineer",
     width: 960,
     height: 1210,
   },
   aside: {
-    roleLine: ["Senior Frontend Engineer", "React, Next.js, TypeScript"],
-    title: ["Frontend", "Architecture"],
+    roleLine: ["Senior Software Engineer", "TypeScript, Next.js, AI & Edge"],
+    title: ["Full-Stack", "Architecture"],
     /** Small avatar stack — decorative, so the images carry empty alt text. */
     stack: [
       "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/react/react-original.svg",
@@ -28,32 +28,34 @@ export const hero = {
       "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/typescript/typescript-original.svg",
       "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/firebase/firebase-original.svg",
       "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/supabase/supabase-original.svg",
+      "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/postgresql/postgresql-original.svg",
+      "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/cloudflareworkers/cloudflareworkers-original.svg",
     ],
     stackBadge: "100%",
     kpi: "5+",
     kpiLabel: "years shipping production apps",
-    note: "Based in Gujrat, PK · Remote-ready",
+    note: "Based in Pakistan (UTC+5) · Remote-ready",
   },
 };
 
 export const collaborate = {
   eyebrow: "Engineering Collaboration",
   title:
-    "You bring the product requirements, and I handle execution from UI components down to database integrations.",
-  body: "I work directly with engineering leaders and product managers who need reliable, production-ready code. Whether you need a complex dashboard built from scratch or a feature set fully integrated, I take ownership from architecture to deployment.",
+    "You bring the product requirements, and I handle execution from UI architecture down to APIs, edge workers, and database schemas.",
+  body: "I work directly with founders, engineering leaders, and product managers who need reliable, production-ready software. Whether you need an AI-powered SaaS built from zero to one or a legacy monolith modernized without downtime, I take ownership from architecture to deployment.",
   badge: "5+ Years Engineering Experience",
   ctaLabel: "Discuss Your Project",
   ctaHref: "/contact/",
   images: [
     {
       src: "/assets/resource/developer-reviewing-web-app-architecture.png",
-      alt: "Developer reviewing web application architecture and UI components on a laptop screen",
+      alt: "Software engineer reviewing full-stack application architecture and API contracts on a laptop screen",
       width: 760,
       height: 760,
     },
     {
       src: "/assets/resource/frontend-engineer-analyzing-component-performance.png",
-      alt: "Frontend engineer analyzing component performance and code structure",
+      alt: "Senior software engineer analyzing system performance and code structure",
       width: 760,
       height: 760,
     },
@@ -63,23 +65,23 @@ export const collaborate = {
 export const about = {
   eyebrow: "Background",
   title:
-    "Five years of shipping code taught me to keep systems simple and focus on execution.",
-  body: "I spent the last five years building and scaling web applications for growth-stage product teams. My primary domain is the browser, but I do not stop at the frontend boundary. When a feature requires a database schema change, an API route, or Stripe webhook integration, I write the code myself.",
+    "Five years of shipping production software taught me to keep systems simple and focus on execution.",
+  body: "I spent the last five years building and scaling web platforms for growth-stage startups and enterprise teams. I work across the entire stack—from modular React and Next.js interfaces down to Cloudflare Workers, PostgreSQL schemas, authentication, and LLM pipelines.",
   points: [
-    "Full-feature ownership from UI components down to backend integrations and database queries.",
-    "Maintainable, clean code structures over complex abstractions that slow down iteration.",
+    "End-to-end feature ownership from UI components down to API middleware and database queries.",
+    "Maintainable, clean architectures over heavy dependencies and over-engineered abstractions.",
     "Direct, transparent updates with zero technical posturing or fluff.",
   ],
   image: {
     src: "/assets/resource/senior-frontend-engineer-reviewing-web-app-code.png",
-    alt: "Senior frontend engineer reviewing web application code and component architecture",
+    alt: "Senior software engineer reviewing full-stack web application code and architecture",
     width: 900,
     height: 954,
   },
   badge: {
     value: "5+",
     label:
-      "Years building production web applications with React, Next.js, and TypeScript.",
+      "Years building production full-stack applications with TypeScript, React, Next.js, and serverless backends.",
   },
   ctaLabel: "See the work",
   ctaHref: "/work/",
@@ -87,7 +89,7 @@ export const about = {
 
 export const servicesHeading = {
   eyebrow: "Services",
-  title: "How I help engineering teams ship better web products.",
+  title: "How I help engineering teams ship better software products.",
   ctaLabel: "Discuss an engagement",
   ctaHref: "/contact/",
 };
@@ -99,14 +101,13 @@ export const workHeading = {
 
 export const journalHeading = {
   eyebrow: "Articles",
-  title:
-    "Notes on frontend architecture, state management, and web performance.",
+  title: "Notes on full-stack architecture, AI workflows, and web performance.",
   ctaLabel: "Read all articles",
   ctaHref: "/journal/",
 };
 
 export const cta = {
-  title: "Ready to scale your web application or ship a critical feature?",
+  title: "Ready to scale your product or ship a critical full-stack feature?",
   body: "Send over your product goals, team needs, or technical requirements. I will review the details and respond with clear next steps within one business day.",
   primaryLabel: "Get in touch",
 };

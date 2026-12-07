@@ -2,7 +2,7 @@ import type { Stat } from "~/types";
 
 export const stats: Stat[] = [
   { value: 5, suffix: "+", label: "Years engineering experience" },
-  { value: 10, suffix: "+", label: "Production web apps shipped" },
+  { value: 10, suffix: "+", label: "Production apps & systems shipped" },
   { value: 99, suffix: "%", label: "Lighthouse performance score" },
 ];
 
@@ -12,14 +12,9 @@ export const statsHeading = {
   tail: "then delivering clean code that scales without breaking.",
 };
 
-/**
- * Poster frame for the studio reel. Set `embedUrl` to a YouTube/Vimeo
- * privacy-friendly embed to make the play button load a real video;
- * leave it empty and the button is hidden.
- */
 export const reel = {
   image: "/assets/resource/senior-frontend-engineer-full-stack-web-apps.png",
-  alt: "Senior frontend engineer demonstrating full-stack web application features",
+  alt: "Senior software engineer demonstrating full-stack and AI web application features",
   width: 1000,
   height: 625,
   embedUrl: "",
